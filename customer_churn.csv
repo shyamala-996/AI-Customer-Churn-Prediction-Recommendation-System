@@ -1,0 +1,11 @@
+CustomerID,Age,Gender,Tenure,MonthlyCharges,TotalCharges,SupportCalls,Complaints,SatisfactionScore,ContractType,PaymentMethod,InternetService,Churn
+1001,25,Male,6,45.99,275.94,3,1,6,Month-to-Month,Credit Card,Fiber,1
+1002,34,Female,24,79.99,1919.76,1,0,9,One Year,Bank Transfer,DSL,0
+1003,41,Male,12,65.5,786,2,1,7,Month-to-Month,UPI,Fiber,1
+1004,29,Female,36,55.75,2007,0,0,10,Two Year,Credit Card,DSL,0
+1005,50,Male,48,95.2,4569.6,5,3,4,Month-to-Month,Debit Card,Fiber,1
+1006,38,Female,18,70,1260,1,0,8,One Year,Bank Transfer,Cable,0
+1007,45,Male,60,110.5,6630,0,0,10,Two Year,Credit Card,Fiber,0
+1008,31,Female,8,52,416,4,2,5,Month-to-Month,UPI,DSL,1
+1009,27,Male,15,60,900,2,1,7,One Year,Debit Card,Cable,0
+1010,55,Female,72,120,8640,0,0,10,Two Year,Bank Transfer,Fiber,0

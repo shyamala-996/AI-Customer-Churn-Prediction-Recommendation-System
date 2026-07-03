@@ -1,0 +1,11 @@
+CustomerID,Prediction,Probability,Probability (%),Risk
+1001,Likely to Churn,0.78,78.0,High
+1002,Likely to Churn,0.68,68.0,Medium
+1003,Likely to Churn,0.78,78.0,High
+1004,Likely to Churn,0.6,60.0,Medium
+1005,Likely to Churn,0.84,84.0,High
+1006,Likely to Churn,0.68,68.0,Medium
+1007,Likely to Churn,0.58,58.0,Medium
+1008,Likely to Churn,0.8,80.0,High
+1009,Likely to Churn,0.72,72.0,High
+1010,No Churn,0.48,48.0,Medium

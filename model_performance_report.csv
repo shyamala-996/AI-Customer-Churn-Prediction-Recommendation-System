@@ -1,0 +1,9 @@
+Metric,Value
+Best Model,Random Forest
+Training Time (sec),0.05
+Testing Time (sec),0.012
+Accuracy,1.0
+Precision,1.0
+Recall,1.0
+F1 Score,1.0
+ROC-AUC,1.0
